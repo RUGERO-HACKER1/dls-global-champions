@@ -1,0 +1,22 @@
+// dls-global-champions/backend/tsconfig.json (UPDATE)
+{
+  "compilerOptions": {
+    "target": "es2020", // Use a modern target
+    "module": "commonjs", // <--- CRUCIAL: Use NodeNext for ES modules
+    "moduleResolution": "node", // <--- CRUCIAL: Use NodeNext resolution
+    // "noEmit": true,
+    // "allowImportingTsExtensions": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true,
+
+    // TypeORM and Decorator settings
+    "emitDecoratorMetadata": true, // <--- Required for TypeORM
+    "experimentalDecorators": true, // <--- Required for TypeORM
+    "rootDir": "./",
+    "outDir": "./dist"
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules"]
+}

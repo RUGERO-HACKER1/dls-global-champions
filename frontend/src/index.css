@@ -1,0 +1,212 @@
+/* frontend/src/index.css (FINAL STYLES) */
+
+body {
+    background-color: #0d1117; /* Dark background */
+    color: #c9d1d9; /* Light text */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- App Container and Layout --- */
+#app-container {
+    min-height: 100vh;
+    background-color: #0d1117;
+}
+
+.container {
+    padding: 16px;
+    margin: 0 auto;
+}
+
+/* --- Navigation Bar --- */
+#navbar-main {
+    padding: 16px;
+    background-color: #161b22;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 24px;
+    align-items: center;
+}
+
+.nav-link {
+    color: #aeb8c3;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.15s;
+}
+
+.nav-link:hover {
+    color: #ffc107;
+}
+
+.nav-register {
+    background-color: #ffc107;
+    color: #161b22;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.nav-register:hover {
+    background-color: #e0a800;
+    color: #161b22;
+}
+
+/* --- Home Component --- */
+#home-content {
+    text-align: center;
+    padding: 80px 16px;
+}
+#home-content h2 span {
+    color: #ffc107;
+}
+.home-button {
+    display: inline-block;
+    background-color: #ffc107;
+    color: #161b22;
+    font-weight: bold;
+    padding: 16px 40px;
+    font-size: 1.25rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+.home-button:hover {
+    background-color: #e0a800;
+}
+
+
+/* --- Forms & Cards (Shared with Register/Login/Schedule) --- */
+#register-container {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#registration-card {
+    background-color: #161b22;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid #30363d;
+}
+
+#registration-card h1 {
+    font-size: 1.875rem;
+    font-weight: bold;
+    text-align: center;
+    color: #ffc107;
+    margin-bottom: 0.5rem;
+}
+
+.form-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #aeb8c3;
+    margin-bottom: 4px;
+}
+
+.input-field, .select-field {
+    width: 100%;
+    padding: 10px 16px;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    box-sizing: border-box;
+}
+
+.input-field:focus, .select-field:focus {
+    border-color: #ffc107;
+    outline: none;
+}
+
+.fee-notice {
+    text-align: center;
+    padding: 12px;
+    background-color: #21262d;
+    border-radius: 8px;
+    border: 1px solid #f0b34d;
+    color: #f0b34d;
+    margin-bottom: 24px;
+}
+
+.fee-notice p {
+    margin: 0;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffc107;
+    color: #161b22;
+    font-size: 1.125rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.submit-button:hover:not(:disabled) {
+    background-color: #e0a800;
+}
+
+.submit-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* --- Message Boxes & Statuses --- */
+.message-success {
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.message-error {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.status-scheduled {
+    color: #ffc107; /* Yellow */
+    font-weight: bold;
+}
+.status-completed {
+    color: #28a745; /* Green */
+    font-weight: bold;
+}
+.status-pending {
+    color: #ff7f50; /* Coral/Orange */
+    font-weight: bold;
+}
